@@ -1,0 +1,51 @@
+.usa-stat-card {
+  background-color: var(--usa-white);
+  border-radius: 8px;
+  padding: 4rem 2rem 2.5rem;
+  position: relative;
+  flex: 1;
+}
+
+.usa-stat-card__icon-wrapper {
+  position: absolute;
+  top: -2.5rem;
+  left: 2rem;
+  width: 5rem;
+  height: 5rem;
+  background-color: var(--usa-dark-violet);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.usa-stat-card__icon {
+  width: 2.5rem;
+  height: 2.5rem;
+}
+
+.usa-stat-card__title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--usa-gray-900);
+  margin-bottom: 1rem;
+}
+
+.usa-stat-card__description {
+  font-size: 0.9rem;
+  line-height: 1.8;
+  color: var(--usa-gray-500);
+  margin: 0;
+}
+
+/* === MOBILE === */
+@media (max-width: 768px) {
+  .usa-stat-card {
+    text-align: center;
+  }
+
+  .usa-stat-card__icon-wrapper {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}

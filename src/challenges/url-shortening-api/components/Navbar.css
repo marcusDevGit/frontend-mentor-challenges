@@ -1,0 +1,147 @@
+.usa-navbar {
+  padding: 2.5rem 0;
+  position: relative;
+}
+
+.usa-navbar__inner {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+}
+
+.usa-navbar__logo {
+  flex-shrink: 0;
+}
+
+.usa-navbar__hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-left: auto;
+  padding: 4px;
+}
+
+.usa-navbar__hamburger span {
+  display: block;
+  width: 24px;
+  height: 3px;
+  background-color: var(--usa-gray-400);
+  border-radius: 2px;
+}
+
+.usa-navbar__menu {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: 1;
+}
+
+.usa-navbar__links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+.usa-navbar__links a {
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--usa-gray-500);
+  transition: color 0.2s;
+}
+
+.usa-navbar__links a:hover {
+  color: var(--usa-gray-900);
+}
+
+.usa-navbar__auth {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  
+}
+
+.usa-navbar__login {
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--usa-gray-500);
+  transition: color 0.2s;
+  
+}
+
+.usa-navbar__login:hover {
+  color: var(--usa-gray-900);
+}
+
+.usa-navbar__signup {
+  padding: 0.6rem 1.5rem;
+  font-size: 0.9rem;
+  text-decoration: none;
+  display: inline-block;
+  padding: 0.85rem 0.5rem;
+}
+
+/* === MOBILE === */
+@media (max-width: 768px) {
+  .usa-navbar {
+    padding: 1.5rem 0;
+  }
+
+  .usa-navbar__hamburger {
+    display: flex;
+  }
+
+  .usa-navbar__menu {
+    display: none;
+    position: absolute;
+    top: 90px;
+    left: 1.5rem;
+    right: 1.5rem;
+    background-color: var(--usa-dark-violet);
+    border-radius: 10px;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 2rem 1.5rem;
+    z-index: 100;
+  }
+
+  .usa-navbar__menu.is-open {
+    display: flex;
+  }
+
+  .usa-navbar__links {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--usa-gray-500);
+    width: 100%;
+  }
+
+  .usa-navbar__links a,
+  .usa-navbar__login {
+    color: var(--usa-white);
+    font-size: 1.1rem;
+  }
+
+  .usa-navbar__auth {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .usa-navbar__login {
+    text-align: center;
+  }
+
+  .usa-navbar__signup {
+    width: 100%;
+    text-align: center;
+    padding: 0.85rem;
+  }
+}

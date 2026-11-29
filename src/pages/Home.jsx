@@ -18,6 +18,14 @@ const CHALLENGES = [
     description:
       "Previsão do tempo atual e para os próximos dias usando a Open-Meteo API.",
   },
+  {
+  slug: "url-shortening-api",
+  title: "URL Shortening API",
+  emoji: "🔗",
+  difficulty: "Intermediate",
+  description:
+    "Landing page com encurtador de URLs integrado à Spoo.me API, persistência no localStorage e cópia para clipboard.",
+},
 ];
 
 export default function Home() {

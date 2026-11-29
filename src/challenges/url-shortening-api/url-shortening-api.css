@@ -1,0 +1,45 @@
+/* ===== TOKENS DE DESIGN (style-guide.md) ===== */
+.usa-wrapper {
+  --usa-cyan: hsl(180, 66%, 49%);
+  --usa-cyan-light: hsl(180, 57%, 75%);
+  --usa-dark-violet: hsl(257, 27%, 26%);
+  --usa-red: hsl(0, 87%, 67%);
+  --usa-gray-400: hsl(0, 0%, 75%);
+  --usa-gray-500: hsl(257, 7%, 63%);
+  --usa-gray-900: hsl(255, 11%, 22%);
+  --usa-gray-950: hsl(260, 8%, 14%);
+  --usa-white: hsl(0, 0%, 100%);
+
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+  color: var(--usa-gray-500);
+  background-color: var(--usa-white);
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* ===== BOTÃO PADRÃO (reutilizado em todo o challenge) ===== */
+.usa-btn {
+  background-color: var(--usa-cyan);
+  color: var(--usa-white);
+  font-family: "Poppins", sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 9999px;
+  padding: 0.85rem 2.5rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  white-space: nowrap;
+}
+
+.usa-btn:hover {
+  background-color: var(--usa-cyan-light);
+}
+
+/* ===== LAYOUT CONTAINER ===== */
+.usa-container {
+  max-width: 1110px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}

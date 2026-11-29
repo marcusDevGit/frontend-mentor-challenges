@@ -30,3 +30,4 @@ dist-ssr
 *.sw?
 .REGRAS-MENTOR.md
 .ai
+.vscode

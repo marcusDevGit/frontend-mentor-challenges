@@ -1,0 +1,11 @@
+.usa-link-list {
+  background-color: hsl(225, 15%, 94%);
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+}
+
+.usa-link-list__items {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}

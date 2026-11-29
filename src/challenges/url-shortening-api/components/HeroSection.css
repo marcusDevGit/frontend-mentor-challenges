@@ -1,0 +1,64 @@
+.usa-hero {
+  padding: 4rem 0 6rem;
+  overflow: hidden;
+}
+
+.usa-hero__inner {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.usa-hero__text {
+  flex: 1;
+  max-width: 540px;
+}
+
+.usa-hero__title {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 700;
+  color: var(--usa-gray-950);
+  line-height: 1.15;
+  letter-spacing: -1px;
+  margin-bottom: 1rem;
+}
+
+.usa-hero__description {
+  font-size: 1rem;
+  line-height: 1.75;
+  margin-bottom: 2rem;
+}
+
+.usa-hero__image-wrapper {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.usa-hero__image {
+  width: 100%;
+  max-width: 700px;
+  transform: translateX(6rem);
+}
+
+/* === MOBILE === */
+@media (max-width: 768px) {
+  .usa-hero {
+    padding: 2rem 0 8rem;
+    text-align: center;
+  }
+
+  .usa-hero__inner {
+    flex-direction: column-reverse;
+    gap: 2.5rem;
+  }
+
+  .usa-hero__image {
+    transform: translateX(2rem);
+    max-width: 100%;
+  }
+
+  .usa-hero__text {
+    max-width: 100%;
+  }
+}

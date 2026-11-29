@@ -1,0 +1,33 @@
+.usa-boost {
+  background-color: var(--usa-dark-violet);
+  background-image: url("../assets/images/bg-boost-desktop.svg");
+  background-size: cover;
+  background-position: center;
+  padding: 4rem 0;
+  text-align: center;
+}
+
+.usa-boost__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.usa-boost__title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--usa-white);
+  margin: 0;
+}
+
+/* === MOBILE === */
+@media (max-width: 768px) {
+  .usa-boost {
+    background-image: url("../assets/images/bg-boost-mobile.svg");
+  }
+
+  .usa-boost__title {
+    font-size: 1.6rem;
+  }
+}

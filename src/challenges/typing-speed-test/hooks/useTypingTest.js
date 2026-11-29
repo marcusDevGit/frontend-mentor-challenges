@@ -3,6 +3,17 @@ import { getRandomPassage } from "../utils/passages";
 
 const TIMED_DURATION = 60;
 
+function loadPersonalBest() {
+  try {
+    const saved = localStorage.getItem("tst-personal-best");
+    if (!saved) return null;
+    const parsed = Number(saved);
+    return Number.isFinite(parsed) && parsed >= 0 ? parsed : null;
+  } catch {
+    return null;
+  }
+}
+
 export function useTypingTest() {
   const [difficulty, setDifficulty] = useState("hard");
   const [mode, setMode] = useState("timed");
@@ -14,10 +25,7 @@ export function useTypingTest() {
   const [timeElapsed, setTimeElapsed] = useState(0);
   const [timeRemaining, setTimeRemaining] = useState(TIMED_DURATION);
   const timerRef = useRef(null);
-  const [personalBest, setPersonalBest] = useState(() => {
-    const saved = localStorage.getItem("tst-personal-best");
-    return saved ? Number(saved) : null;
-  });
+  const [personalBest, setPersonalBest] = useState(() => loadPersonalBest());
 
   const calculateWPM = useCallback((charsTyped, seconds) => {
     if (seconds <= 0) return 0;
@@ -27,8 +35,8 @@ export function useTypingTest() {
   }, []);
 
   const calculateAccuracy = useCallback((charsTyped, errorCount) => {
-    if (charsTyped === 0) return 100;
-    const correct = charsTyped - errorCount;
+    if (charsTyped <= 0) return 100;
+    const correct = Math.max(0, charsTyped - errorCount);
     return Math.round((correct / charsTyped) * 100);
   }, []);
 
@@ -96,8 +104,7 @@ export function useTypingTest() {
 
   const restartTest = useCallback(() => {
     clearInterval(timerRef.current);
-    const saved = localStorage.getItem("tst-personal-best");
-    setPersonalBest(saved ? Number(saved) : null);
+    setPersonalBest(loadPersonalBest());
 
     setPassage(getRandomPassage(difficulty));
     setCurrentIndex(0);
@@ -110,13 +117,12 @@ export function useTypingTest() {
 
   const changeDifficulty = useCallback(
     (newDifficulty) => {
+      if (status === "running") return;
       setDifficulty(newDifficulty);
-      if (status !== "running") {
-        setPassage(getRandomPassage(newDifficulty));
-        setCurrentIndex(0);
-        setErrors(new Set());
-        setTotalErrors(0);
-      }
+      setPassage(getRandomPassage(newDifficulty));
+      setCurrentIndex(0);
+      setErrors(new Set());
+      setTotalErrors(0);
     },
     [status],
   );
@@ -153,13 +159,19 @@ export function useTypingTest() {
     if (status !== "finished") return;
     if (finalWpm <= 0) return;
 
-    const saved = localStorage.getItem("tst-personal-best");
-    const currentBest = saved ? Number(saved) : null;
+    const currentBest = loadPersonalBest();
 
     if (currentBest === null || finalWpm > currentBest) {
       localStorage.setItem("tst-personal-best", String(finalWpm));
     }
   }, [status, finalWpm]);
+
+  const displayedPersonalBest =
+    status === "finished" &&
+    finalWpm > 0 &&
+    (personalBest === null || finalWpm > personalBest)
+      ? finalWpm
+      : personalBest;
 
   return {
     // Estado
@@ -179,9 +191,9 @@ export function useTypingTest() {
     finalAccuracy,
     totalErrors,
     totalChars: passage.text.length,
-    correctChars: currentIndex - totalErrors,
+    correctChars: Math.max(0, currentIndex - errors.size),
     resultType,
-    personalBest,
+    personalBest: displayedPersonalBest,
     // Ações
     handleKeyPress,
     startTest,
