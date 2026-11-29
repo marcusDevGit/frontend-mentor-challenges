@@ -10,6 +10,8 @@ Resoluções de desafios do [Frontend Mentor](https://www.frontendmentor.io/), c
 | :------------------- | :---------: | :------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------- |
 | ⌨️ Typing Speed Test |   Junior    | [Ver desafio](https://marcusdevgit.github.io/frontend-mentor-challenges/#/typing-speed-test) | [Frontend Mentor](https://www.frontendmentor.io/challenges/typing-speed-test) |
 | 🌤️ Weather App       |   Intermediate    | [Ver desafio](https://marcusdevgit.github.io/frontend-mentor-challenges/#/weather-app)       | [Frontend Mentor](https://www.frontendmentor.io/challenges/weather-app-K1FhddVm49)       |
+| 🔗 URL Shortening API |   Intermediate    | [Ver desafio](https://marcusdevgit.github.io/frontend-mentor-challenges/#/url-shortening-api) | [Frontend Mentor](https://www.frontendmentor.io/challenges/url-shortening-api-landing-page-2vW7E2c00) |
+| 🚀 Maker Pre-launch Landing Page | Junior | [Ver desafio](https://marcusdevgit.github.io/frontend-mentor-challenges/#/maker-pre-launch-landing-page) | [Frontend Mentor](https://www.frontendmentor.io/challenges/maker-pre-launch-landing-page-WVZIJtKLd) |
 
 ## 🏗️ Arquitetura
 

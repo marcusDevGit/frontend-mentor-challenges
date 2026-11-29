@@ -1,0 +1,24 @@
+.mpl-header {
+  padding: 5rem 0 4rem;
+}
+
+.mpl-header__logo {
+  display: block;
+}
+
+@media (max-width: 1024px) {
+  .mpl-header {
+    padding: 3rem 0 3.5rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .mpl-header {
+    padding: 2.5rem 0 3rem;
+  }
+
+  .mpl-header__inner {
+    display: flex;
+    justify-content: center;
+  }
+}

@@ -1,0 +1,142 @@
+.mpl-hero {
+  position: relative;
+  padding: 2rem 0 7rem;
+  overflow: hidden;
+}
+
+.mpl-hero__mobile-banner {
+  display: none;
+}
+
+.mpl-hero__stage {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.mpl-hero__illustration {
+  flex-shrink: 0;
+  pointer-events: none;
+}
+
+.mpl-hero__illustration--left {
+  transform: translateX(-3rem);
+}
+
+.mpl-hero__illustration--right {
+  transform: translateX(3rem);
+}
+
+.mpl-hero__content {
+  position: relative;
+  z-index: 1;
+  max-width: 540px;
+  text-align: center;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.mpl-hero__squiggle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: -1;
+  pointer-events: none;
+  max-width: none;
+}
+
+.mpl-hero__title {
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  font-weight: 800;
+  color: var(--mpl-white);
+  line-height: 1.17;
+  margin: 0 0 1.5rem;
+}
+
+.mpl-hero__title span {
+  color: var(--mpl-cyan);
+}
+
+.mpl-hero__description {
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--mpl-gray);
+  margin: 0 0 3.5rem;
+}
+
+.mpl-hero__scroll {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.mpl-hero__scroll:hover {
+  transform: translateY(4px);
+  opacity: 0.85;
+}
+
+@media (max-width: 1024px) {
+  .mpl-hero {
+    padding: 1rem 0 5rem;
+  }
+
+  .mpl-hero__illustration {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  .mpl-hero__illustration--left {
+    width: 314px;
+    left: -9.5rem;
+  }
+
+  .mpl-hero__illustration--right {
+    width: 317px;
+    right: -9.5rem;
+  }
+
+  .mpl-hero__content {
+    max-width: 457px;
+    padding: 1rem;
+  }
+
+  .mpl-hero__title {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .mpl-hero {
+    padding: 0 0 4.5rem;
+  }
+
+  .mpl-hero__mobile-banner {
+    display: block;
+    margin-bottom: 2.5rem;
+  }
+
+  .mpl-hero__mobile-banner img {
+    width: 100%;
+    display: block;
+  }
+
+  .mpl-hero__illustration,
+  .mpl-hero__squiggle {
+    display: none;
+  }
+
+  .mpl-hero__content {
+    max-width: 100%;
+    padding: 0 1.5rem;
+  }
+
+  .mpl-hero__description {
+    margin-bottom: 2rem;
+  }
+}

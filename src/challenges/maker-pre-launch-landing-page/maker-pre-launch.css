@@ -1,0 +1,34 @@
+/* ===== TOKENS DE DESIGN (Maker Pre-Launch) ===== */
+.mpl-wrapper {
+  --mpl-bg: #080c20;
+  --mpl-surface: #093f68;
+  --mpl-cyan: #3ee9e5;
+  --mpl-white: #ffffff;
+  --mpl-gray: #777f98;
+  --mpl-error: #ff2965;
+
+  font-family: "Plus Jakarta Sans", sans-serif;
+  background-color: var(--mpl-bg);
+  color: var(--mpl-gray);
+  min-height: 100vh;
+  overflow-x: hidden;
+  line-height: 1.65;
+}
+
+.mpl-container {
+  max-width: 1110px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+@media (max-width: 1024px) {
+  .mpl-container {
+    padding: 0 2.5rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .mpl-container {
+    padding: 0 1.5rem;
+  }
+}

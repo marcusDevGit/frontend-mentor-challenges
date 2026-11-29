@@ -26,6 +26,14 @@ const CHALLENGES = [
   description:
     "Landing page com encurtador de URLs integrado à Spoo.me API, persistência no localStorage e cópia para clipboard.",
 },
+  {
+    slug: "maker-pre-launch-landing-page",
+    title: "Maker Pre-launch Landing Page",
+    emoji: "🚀",
+    difficulty: "Junior",
+    description:
+      "Landing page de pré-lançamento com seção de benefícios, planos de preço e validação customizada de e-mail.",
+  },
 ];
 
 export default function Home() {

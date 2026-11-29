@@ -3,6 +3,7 @@ import Home from "./pages/Home";
 import TypingSpeedTest from "./challenges/typing-speed-test/typing-speed-test";
 import WeatherApp from "./challenges/weather-app/weather-app";
 import UrlShorteningApi from "./challenges/url-shortening-api/url-shortening-api";
+import MakerPreLaunchLandingPage from "./challenges/maker-pre-launch-landing-page/maker-pre-launch";
 
 function App() {
   return (
@@ -12,6 +13,10 @@ function App() {
         <Route path="/typing-speed-test" element={<TypingSpeedTest />} />
         <Route path="/weather-app" element={<WeatherApp />} />
         <Route path="/url-shortening-api" element={<UrlShorteningApi />} />
+        <Route
+          path="/maker-pre-launch-landing-page"
+          element={<MakerPreLaunchLandingPage />}
+        />
       </Routes>
     </HashRouter>
   );
