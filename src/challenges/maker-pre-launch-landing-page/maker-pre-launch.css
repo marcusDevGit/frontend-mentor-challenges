@@ -4,6 +4,9 @@
   --mpl-surface: #093f68;
   --mpl-cyan: #3ee9e5;
   --mpl-white: #ffffff;
+  --mpl-white-muted: rgba(255, 255, 255, 0.65);
+  --mpl-bg-muted: rgba(8, 12, 32, 0.65);
+  --mpl-placeholder: rgba(255, 255, 255, 0.4);
   --mpl-gray: #777f98;
   --mpl-error: #ff2965;
 
@@ -16,19 +19,28 @@
 }
 
 .mpl-container {
-  max-width: 1110px;
+  max-width: 69.375rem;
   margin: 0 auto;
   padding: 0 1.5rem;
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 64em) {
   .mpl-container {
     padding: 0 2.5rem;
   }
 }
 
-@media (max-width: 640px) {
+@media (max-width: 40em) {
   .mpl-container {
     padding: 0 1.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mpl-wrapper *,
+  .mpl-wrapper *::before,
+  .mpl-wrapper *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
   }
 }

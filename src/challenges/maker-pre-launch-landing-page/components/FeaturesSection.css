@@ -14,10 +14,10 @@
 }
 
 .mpl-feature-card__icon-box {
-  width: 160px;
-  height: 164px;
+  width: 10rem;
+  height: 10.25rem;
   background-color: var(--mpl-surface);
-  border-radius: 45px;
+  border-radius: 2.8125rem;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -38,14 +38,14 @@
   margin: 0;
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 64em) {
   .mpl-features {
     padding: 4rem 0;
   }
 
   .mpl-features__grid {
     grid-template-columns: 1fr;
-    max-width: 573px;
+    max-width: 35.8125rem;
     gap: 2.5rem;
   }
 
@@ -64,9 +64,9 @@
   }
 
   .mpl-feature-card__icon-box {
-    width: 120px;
-    height: 124px;
-    border-radius: 36px;
+    width: 7.5rem;
+    height: 7.75rem;
+    border-radius: 2.25rem;
     flex-shrink: 0;
     margin-bottom: 0;
   }
@@ -81,7 +81,7 @@
   }
 }
 
-@media (max-width: 640px) {
+@media (max-width: 40em) {
   .mpl-features {
     padding: 3.5rem 0;
   }

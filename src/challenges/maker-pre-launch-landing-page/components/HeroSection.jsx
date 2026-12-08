@@ -8,7 +8,12 @@ import "./HeroSection.css";
 export function HeroSection() {
   function handleScrollClick(e) {
     e.preventDefault();
-    document.getElementById("mpl-features")?.scrollIntoView({ behavior: "smooth" });
+    const prefersReducedMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
+    document
+      .getElementById("mpl-features")
+      ?.scrollIntoView({ behavior: prefersReducedMotion ? "auto" : "smooth" });
   }
 
   return (

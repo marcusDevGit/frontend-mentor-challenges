@@ -32,7 +32,7 @@
   justify-content: center;
   align-items: flex-start;
   gap: 1rem;
-  max-width: 476px;
+  max-width: 29.75rem;
   margin: 0 auto;
 }
 
@@ -45,10 +45,10 @@
 
 .mpl-notify__input {
   width: 100%;
-  height: 48px;
+  height: 3rem;
   padding: 0 1.125rem;
   border-radius: 9999px;
-  border: 2px solid transparent;
+  border: 0.125rem solid transparent;
   background-color: var(--mpl-surface);
   color: var(--mpl-white);
   font-family: "Plus Jakarta Sans", sans-serif;
@@ -60,7 +60,7 @@
 }
 
 .mpl-notify__input::placeholder {
-  color: rgba(255, 255, 255, 0.4);
+  color: var(--mpl-placeholder);
 }
 
 .mpl-notify__input:focus {
@@ -89,10 +89,10 @@
 }
 
 .mpl-notify__btn {
-  height: 48px;
+  height: 3rem;
   padding: 0 1.125rem;
   border-radius: 9999px;
-  border: 2px solid var(--mpl-cyan);
+  border: 0.125rem solid var(--mpl-cyan);
   background-color: var(--mpl-cyan);
   color: var(--mpl-surface);
   font-family: "Plus Jakarta Sans", sans-serif;
@@ -109,7 +109,14 @@
   color: var(--mpl-white);
 }
 
-@media (max-width: 640px) {
+@media (prefers-reduced-motion: reduce) {
+  .mpl-notify__input,
+  .mpl-notify__btn {
+    transition: none;
+  }
+}
+
+@media (max-width: 40em) {
   .mpl-notify {
     padding: 4.5rem 0 5.5rem;
   }

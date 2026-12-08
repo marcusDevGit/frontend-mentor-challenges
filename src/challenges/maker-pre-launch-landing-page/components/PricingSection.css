@@ -3,7 +3,7 @@
 }
 
 .mpl-pricing__header {
-  max-width: 540px;
+  max-width: 33.75rem;
   margin: 0 auto 6.5rem;
   text-align: center;
 }
@@ -32,9 +32,9 @@
 .mpl-pricing-card {
   position: relative;
   width: 100%;
-  max-width: 445px;
+  max-width: 27.8125rem;
   background-color: var(--mpl-surface);
-  border-radius: 8px;
+  border-radius: 0.5rem;
   padding: 3rem 2.375rem;
   box-sizing: border-box;
 }
@@ -47,12 +47,12 @@
 
 .mpl-pricing-card__icon {
   position: absolute;
-  top: -23px;
+  top: -1.4375rem;
   left: 2.375rem;
 }
 
 .mpl-pricing-card--featured .mpl-pricing-card__icon {
-  top: -33px;
+  top: -2.0625rem;
 }
 
 .mpl-pricing-card__title {
@@ -69,12 +69,12 @@
 .mpl-pricing-card__description {
   font-size: 0.9375rem;
   font-weight: 500;
-  color: rgba(255, 255, 255, 0.65);
+  color: var(--mpl-white-muted);
   margin: 0 0 1.5rem;
 }
 
 .mpl-pricing-card--featured .mpl-pricing-card__description {
-  color: rgba(8, 12, 32, 0.65);
+  color: var(--mpl-bg-muted);
 }
 
 .mpl-pricing-card__price-row {
@@ -98,7 +98,7 @@
 .mpl-pricing-card__period {
   font-size: 0.9375rem;
   font-weight: 500;
-  color: rgba(8, 12, 32, 0.65);
+  color: var(--mpl-bg-muted);
 }
 
 .mpl-pricing-card__list {
@@ -132,7 +132,7 @@
   color: var(--mpl-surface);
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 64em) {
   .mpl-pricing {
     padding: 4.5rem 0;
   }
@@ -143,7 +143,7 @@
   }
 }
 
-@media (max-width: 640px) {
+@media (max-width: 40em) {
   .mpl-pricing__title {
     font-size: 1.5rem;
   }

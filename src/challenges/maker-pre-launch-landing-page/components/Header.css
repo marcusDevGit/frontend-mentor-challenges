@@ -6,13 +6,13 @@
   display: block;
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 64em) {
   .mpl-header {
     padding: 3rem 0 3.5rem;
   }
 }
 
-@media (max-width: 640px) {
+@media (max-width: 40em) {
   .mpl-header {
     padding: 2.5rem 0 3rem;
   }
