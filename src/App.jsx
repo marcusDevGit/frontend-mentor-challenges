@@ -4,6 +4,7 @@ import TypingSpeedTest from "./challenges/typing-speed-test/typing-speed-test";
 import WeatherApp from "./challenges/weather-app/weather-app";
 import UrlShorteningApi from "./challenges/url-shortening-api/url-shortening-api";
 import MakerPreLaunchLandingPage from "./challenges/maker-pre-launch-landing-page/maker-pre-launch";
+import InteractiveCommentsSection from "./challenges/interactive-comments-section/interactive-comments-section";
 
 function App() {
   return (
@@ -16,6 +17,10 @@ function App() {
         <Route
           path="/maker-pre-launch-landing-page"
           element={<MakerPreLaunchLandingPage />}
+        />
+        <Route
+          path="/interactive-comments-section"
+          element={<InteractiveCommentsSection />}
         />
       </Routes>
     </HashRouter>

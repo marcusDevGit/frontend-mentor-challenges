@@ -34,6 +34,14 @@ const CHALLENGES = [
     description:
       "Landing page de pré-lançamento com seção de benefícios, planos de preço e validação customizada de e-mail.",
   },
+  {
+    slug: "interactive-comments-section",
+    title: "Interactive Comments Section",
+    emoji: "💬",
+    difficulty: "Intermediate",
+    description:
+      "Seção interativa de comentários com CRUD completo, respostas aninhadas, votação, persistência no localStorage e modal de confirmação.",
+  },
 ];
 
 export default function Home() {
